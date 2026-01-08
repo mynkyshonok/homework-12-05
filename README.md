@@ -4,7 +4,7 @@
 
 Напишите запрос к учебной базе данных, который вернёт процентное отношение общего размера всех индексов к общему размеру всех таблиц.
 
-<img width="532" height="223" alt="image" src="https://github.com/user-attachments/assets/5677e90f-1d03-42d5-96b2-38840731c8db" />
+<img width="687" height="209" alt="image" src="https://github.com/user-attachments/assets/f6f218ad-0ba7-43b9-a87f-b162009af2dc" />
 
 
 ### Задание 2
